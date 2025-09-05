@@ -1,0 +1,22 @@
+{
+    "gmail": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "instructions": "Requires App Password. Enable 2FA first, then generate App Password."
+    },
+    "outlook": {
+        "smtp_server": "smtp-mail.outlook.com", 
+        "smtp_port": 587,
+        "instructions": "Usually works with regular password. May need to enable 'Less secure apps'."
+    },
+    "yahoo": {
+        "smtp_server": "smtp.mail.yahoo.com",
+        "smtp_port": 587,
+        "instructions": "Enable 'Less secure apps' in Yahoo Mail settings."
+    },
+    "protonmail": {
+        "smtp_server": "127.0.0.1",
+        "smtp_port": 1025,
+        "instructions": "Requires ProtonMail Bridge application."
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "727724eucy037@skcet.ac.in",
+    "sender_password": "amiy dllw mlps rbob",
+    "email_subject": "Guess what? Your Results Just Dropped!",
+    "email_template": "Yo {student_name},\n\nSurprise surprise! The exam results have finally landed!\n\nHere's what you scored:\n\n{marks_details}\n\nIf you're happy, awesome! If not, don't worry - even legends have plot twists. Ping me if you wanna talk about it!\n\nStay cool,\nJayachandran\nYour CR (Chief Reminder)"
+}
